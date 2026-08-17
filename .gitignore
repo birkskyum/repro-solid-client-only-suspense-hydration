@@ -1,0 +1,5 @@
+node_modules
+.vinxi
+.nitro
+.output
+.DS_Store
